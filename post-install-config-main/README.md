@@ -8,7 +8,7 @@ This tutorial outlines the post-install configuration of the open-source help de
 
 <h2>Video Demonstration</h2>
 
-- ### [YouTube: How To Configure osTicket, post-installation](https://youtu.be/eP84UUlTidM)
+- ### [YouTube: How To Configure osTicket, post-installation](https://youtu.be/f_3fyHoYk6s)
 
 <h2>Environments and Technologies Used</h2>
 
